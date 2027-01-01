@@ -2,7 +2,13 @@
 
 A two-part 3D-printed case with a bolt-on handle for the ZK-3002T (TPA3255) board with external potentiometers.
 
-**Status: untested prototype.** The fit test has been printed once; the changes made after it, and the full case, have not been checked on the real parts.
+**Status: not fully tested. I made this mostly for my own use.** The fit test has been printed once; the changes made after it, and the full case, have not been checked on the real parts. Check everything against your own parts before relying on it.
+
+## The parts it was designed around
+
+- Board: [Wuzhi ZK-3002T, external potentiometer version](https://www.amazon.com/dp/B0CKDZ4LF5)
+- Speaker connectors: [Howonder 4-pole square SpeakON-style panel sockets, 8-pack with screws](https://www.amazon.com/dp/B0CZLDLJWG) (listed as unavailable on 2027-01-01). Other D-style sockets may fit, but have not been tried.
+- A DC supply for the board's barrel jack (5.5 x 2.5 mm, 18-50 V; check polarity, the board has no reverse protection)
 
 ![Front](images/front.png)
 ![Rear](images/rear.png)
@@ -29,7 +35,7 @@ The print files are intended to need no supports (not yet verified).
 ## Hardware
 
 - #4 x 1/2 in. pan-head sheet metal screws: 4 from the bottom, 4 for the handle
-- 2 panel-mount SpeakOn connectors with their screws
+- 2 of the SpeakON sockets above, with their screws
 
 Screw on the handle and the SpeakOns before fitting the board.
 
