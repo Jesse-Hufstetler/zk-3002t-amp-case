@@ -52,3 +52,7 @@ Screw on the handle and the SpeakOns before fitting the board.
 Pins are 2.3 mm (2.5 mm was slightly tight). Knob holes are 8.2 mm in a 2 mm wall.
 
 Designed together with Claude (Anthropic's AI assistant).
+
+## License
+
+[CC0 1.0](LICENSE): public domain, use it however you like.
